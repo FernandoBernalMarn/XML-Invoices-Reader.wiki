@@ -22,7 +22,7 @@ Search "XML-Invoices-Reader"
 
 ## Usage
 
-### Validate if local xml file contains a valid structure.
+### Validate if xml file loaded into string contains a valid structure.
 
 In this case exist a method that returns a bool indicating if the structure of string given is valid.
 
@@ -39,7 +39,7 @@ if (TryParse.TryParseFromString(xmlString ))
 }
 ```
 
-### Validate if xml file loaded into string contains a valid structure.
+### Validate if local xml file contains a valid structure.
 
 In this case exist a method that returns a bool indicating if the structure of the local file given is valid.
 
