@@ -7,7 +7,7 @@ Into [Readme File](https://github.com/FernandoBernalMarn/XML-Invoices-Reader/blo
 ## Installation
 
 For the installation download the .dll via [NuGet](https://www.nuget.org/packages/XML-Invoices-Reader/).
-
+_(This Wiki is based on the version 2.0.0)_
 ### Package Manager Console 
 
 ```
